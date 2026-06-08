@@ -115,6 +115,6 @@ source $ZSH/oh-my-zsh.sh
 export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
 
 # Moderno riku konfiguracija
-alias ls='lsd -la --icon always'
+alias ls='eza -la --icons'
 alias cat='batcat'
 eval "$(zoxide init zsh)"
